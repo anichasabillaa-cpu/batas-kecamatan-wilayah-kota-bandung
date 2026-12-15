@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Persebaran Pendidikan Kota Bandung</title>
+
+    <link rel="stylesheet"
+    href="https://unpkg.com/leaflet/dist/leaflet.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Persebaran Pendidikan Kota Bandung</h1>
+    <p>Sistem Informasi Geografis Pendidikan</p>
+</header>
+
+<section class="dashboard">
+    <div class="stat">
+        <h3 id="total">0</h3>
+        <p>Total Sekolah</p>
+    </div>
+
+    <div class="stat">
+        <h3 id="sd">0</h3>
+        <p>Sekolah SD</p>
+    </div>
+
+    <div class="stat">
+        <h3 id="smp">0</h3>
+        <p>Sekolah SMP</p>
+    </div>
+
+    <div class="stat">
+        <h3 id="sma">0</h3>
+        <p>Sekolah SMA/SMK</p>
+    </div>
+</section>
+
+<div class="filter">
+    <label>Filter Pendidikan:</label>
+    <select id="filter">
+        <option value="Semua">Semua Jenjang</option>
+        <option value="SD">SD</option>
+        <option value="SMP">SMP</option>
+        <option value="SMA">SMA</option>
+        <option value="SMK">SMK</option>
+    </select>
+</div>
+
+<div id="map"></div>
+
+<footer>
+    <p>© 2026 Sistem Informasi Pendidikan Kota Bandung</p>
+</footer>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
